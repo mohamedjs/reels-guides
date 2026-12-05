@@ -7,5 +7,6 @@
 |---|---|---|
 | [الأوضة التِك 1: delegate](ep01-delegate/) | `delegate` | إزاي Claude بيخطط وGemini بينفذ، والسكيل |
 | [الأوضة التِك 2: الفيديو ده اتعمل إزاي](ep02-how-made/) | `blender` | الأدوات الأربعة وخطوات عمل الفيديو |
+| [الأوضة التِك 3: upload](ep03-upload/) | `upload` | إزاي Gemini بيرفع الفيديو من كروم بـ DevTools وPlaywright، السكريبت وقالب البريف |
 
 السكيلز نفسها في [mohamedjs/claude-skills](https://github.com/mohamedjs/claude-skills).
