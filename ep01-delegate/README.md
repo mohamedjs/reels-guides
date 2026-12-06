@@ -22,7 +22,9 @@ chmod +x ~/.claude/skills/delegate/delegate.sh
 
 محتاج `agy` متثبت وعامل تسجيل دخول مرة واحدة.
 
+**الشرح الكامل** (Windows وMac وLinux، لينك تحميل Antigravity، الموديلات حسب حسابك، وإزاي تكلمه خطوة بخطوة): [claude-skills/delegate](https://github.com/mohamedjs/claude-skills/tree/main/delegate).
+
 ## الاستخدام
-قول لـ Claude Code «delegate المهمة دي لـ Gemini»، أو اكتب `/delegate`.
+قول لـ Claude Code «delegate المهمة دي لـ Gemini»، أو اكتب `/delegate`. على الحساب المجاني بتاع Google استخدم `hydrogen` (شغّل `agy models` تشوف الموديلات المتاحة ليك).
 
 السكيل: [claude-skills/delegate](https://github.com/mohamedjs/claude-skills/tree/main/delegate)
