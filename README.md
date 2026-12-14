@@ -10,5 +10,6 @@
 | [الأوضة التِك 2: Claude مش بيفتكر… بيقرا](ep02-skills/) | `template` | قالب سكيل جاهز، يعني إيه SKILL.md والوصف، التثبيت على Windows وMac وLinux، وإزاي Gemini يقرا نفس السكيلز |
 | [الأوضة التِك 3: upload](ep03-upload/) | `upload` | إزاي Gemini بيرفع الفيديو من كروم بـ DevTools وPlaywright، السكريبت وقالب البريف |
 | [بوست: ChatGPT Sites](carousel-08-chatgpt-sites/) | `SITES` | يعني إيه ChatGPT Sites، الفرق عن الـ artifacts، ولينكات شرح OpenAI خطوة بخطوة |
+| [الأوضة التِك 5: إحنا اتعملنا إزاي](ep05-behind-scenes/) | `render` | شرح الكواليس كامل بالإنجليزي على Windows وMac وLinux + سكيل جاهزة (`room-to-3d-reel`) تبني أوضتك 3D في Blender وتجمّع الريل بـ FFmpeg |
 
 ده المرجع: أي لينك بيتبعت من الريلز بيوصل هنا.
