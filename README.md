@@ -12,5 +12,6 @@
 | [بوست: ChatGPT Sites](carousel-08-chatgpt-sites/) | `SITES` | يعني إيه ChatGPT Sites، الفرق عن الـ artifacts، ولينكات شرح OpenAI خطوة بخطوة |
 | [الأوضة التِك 5: إحنا اتعملنا إزاي](ep05-behind-scenes/) | `render` | شرح الكواليس كامل بالإنجليزي على Windows وMac وLinux + سكيل جاهزة (`room-to-3d-reel`) تبني أوضتك 3D في Blender وتجمّع الريل بـ FFmpeg |
 | [Byte: FLiTo صورة ← 3D](flito-3d/) | `3D` | يعني إيه FLiTo، لينكات Hugging Face وGitHub، والتثبيت والتشغيل على Mac وLinux خطوة بخطوة |
+| [Byte: Astra 3D Studio](astra-3d-studio/) | `STUDIO` | استوديو 3D بالكود مع AI agents: التثبيت، أول مشهد بـ `npm run brief`، تقسيم الشغل بين الـ agents، وليستة الـ 50 أداة |
 
 ده المرجع: أي لينك بيتبعت من الريلز بيوصل هنا.
