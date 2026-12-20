@@ -14,5 +14,6 @@
 | [Byte: FLiTo صورة ← 3D](flito-3d/) | `3D` | يعني إيه FLiTo، لينكات Hugging Face وGitHub، والتثبيت والتشغيل على Mac وLinux خطوة بخطوة |
 | [Byte: Astra 3D Studio](astra-3d-studio/) | `STUDIO` | استوديو 3D بالكود مع AI agents: التثبيت، أول مشهد بـ `npm run brief`، تقسيم الشغل بين الـ agents، وليستة الـ 50 أداة |
 | [Byte: C++ 3D Styles](cpp-3d-styles/) | `STYLES` | 630 ستايل 3D بكود C++ بس: لينك الموقع وكل الأكواد، تشغيل ستايل، Copy recipe لأي AI agent، وكود مشهد العيلة قدام البحر |
+| [Lura: مساعد صوتي على جهازك](lura/) | `lura` | يعني إيه لورا وتعمل إيه، التثبيت على Windows وMac وLinux، أول تشغيل بالمفتاح، الكونكتورز، وحل المشاكل (بالإنجليزي) |
 
 ده المرجع: أي لينك بيتبعت من الريلز بيوصل هنا.
