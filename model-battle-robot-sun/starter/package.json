@@ -1,0 +1,4 @@
+{ "name": "scene", "private": true, "type": "module",
+  "scripts": { "dev": "vite --host 127.0.0.1", "capture": "node tools/capture.mjs" },
+  "dependencies": { "three": "0.187.0", "weedsjs": "file:./vendor/weedsjs", "allweatherjs": "file:./vendor/AllWeatherJS" },
+  "devDependencies": { "vite": "^7.0.0", "playwright-core": "^1.60.0" } }
